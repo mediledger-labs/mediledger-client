@@ -1,0 +1,76 @@
+.calendarContainer {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f0f0f0;
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin: 0;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      button { background: none; border: none; cursor: pointer; color: #666; }
+    }
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 12px;
+
+    .day {
+      aspect-ratio: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      background: #f8f9fa;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      border: 1px solid transparent;
+
+      &:hover {
+        background: #f0f4ff;
+        border-color: #0052ff;
+        transform: translateY(-2px);
+      }
+
+      span { font-weight: 500; }
+    }
+  }
+
+  .loader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    color: #0052ff;
+    gap: 0.5rem;
+    
+    svg { animation: spin 1s linear infinite; }
+  }
+
+  .error {
+    margin-top: 1rem;
+    color: #dc2626;
+    background: #fee2e2;
+    padding: 0.75rem;
+    border-radius: 8px;
+    font-size: 0.875rem;
+  }
+}
